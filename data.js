@@ -24,6 +24,21 @@ window.DEFAULT_EMPLOYEES = [
 // 整理自 GitHub (spencer384) 的所有專案
 window.DEFAULT_PROJECTS = [
   {
+    id: "proj-nurburgring-redbull-f1",
+    name: "nurburgring-redbull-f1",
+    displayName: "鈕柏林 GP · 紅牛 F1 競速",
+    collection: "art3d",
+    collectionLabel: "3D 數位藝術",
+    description: "以 Blender High Poly 紅牛 F1 車模搭配鈕柏林 GP 大獎賽道打造的 Three.js 3D 競速遊戲，支援 AI 對戰、V10 高轉速引擎聲浪、OBB 碰撞物理與手機陀螺儀體感操控。",
+    employeeId: "emp-spencer",
+    status: "Live",
+    language: "JavaScript",
+    repoUrl: "https://github.com/spencer384/nurburgring-redbull-f1",
+    liveUrl: "https://spencer384.github.io/nurburgring-redbull-f1/",
+    updatedAt: "2026-12-08T12:27:00Z",
+    tags: ["Blender", "Three.js", "F1 Racing", "手機陀螺儀"]
+  },
+  {
     id: "proj-qianli-jiangshan",
     name: "qianli-jiangshan",
     displayName: "千里江山圖 · 數位長卷",
